@@ -20,6 +20,7 @@
     "redis": "^4.7.0",
     "ethers": "^6.13.0",
     "@cassandra/core": "workspace:*",
+    "@cassandra/eas-attest": "workspace:*",
     "zod": "^3.23.0",
     "dotenv": "^16.4.0"
   },

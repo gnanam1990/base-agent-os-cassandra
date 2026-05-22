@@ -30,5 +30,17 @@ def ws(markets, redis_url):
 
     asyncio.run(run())
 
+@main.command()
+@click.option('--redis-url', default=lambda: os.environ.get('REDIS_URL', 'redis://localhost:6379/0'))
+def watcher(redis_url):
+    from .watcher import consume
+    from .store import Store
+    async def run():
+        bus = Bus(redis_url)
+        await bus.connect()
+        store = Store()
+        await consume(bus, store)
+    asyncio.run(run())
+
 if __name__ == '__main__':
     main()

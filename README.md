@@ -18,7 +18,7 @@ To be filled in after Stage 09.
 
 ## On-chain
 
-To be filled in after Stage 04.
+- **CassandraRegistry** - Pending deployment (see ops/deployments.json)
 
 ## Part of the Base Agent OS
 

@@ -14,7 +14,15 @@ track record.
 
 ## Endpoints
 
-To be filled in after Stage 09.
+| Route | Method | Price | Description |
+|---|---|---|---|
+| `/api/signals/latest` | GET | $0.50 | Latest active signal (60s delay) |
+| `/api/signals/stream` | GET | $5.00/h | SSE real-time signal stream |
+| `/api/signals/:id/deep` | GET | $10.00 | Deep signal info with attestation |
+| `/api/signals/:id/hedge` | POST | $20.00 | Hedge execution voucher |
+| `/api/reputation/score` | GET | Free | On-chain reputation score |
+| `/api/reputation/breakdown` | GET | Free | Signal breakdown by bucket |
+| `/health` | GET | Free | Health check |
 
 ## On-chain
 

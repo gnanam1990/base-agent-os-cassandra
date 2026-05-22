@@ -8,11 +8,24 @@
     "typecheck": "tsc --noEmit",
     "dev": "tsx watch src/index.ts",
     "start": "node dist/index.js",
-    "test": "echo 'no tests yet'"
+    "test": "echo 'no tests yet'",
+    "attester": "tsx src/workers/attester.ts",
+    "resolver": "tsx src/workers/resolver.ts"
   },
-  "dependencies": {},
+  "dependencies": {
+    "hono": "^4.6.0",
+    "@hono/node-server": "^1.13.0",
+    "x402-hono": "^0.4.0",
+    "@coinbase/x402": "^0.4.0",
+    "redis": "^4.7.0",
+    "ethers": "^6.13.0",
+    "@cassandra/core": "workspace:*",
+    "zod": "^3.23.0",
+    "dotenv": "^16.4.0"
+  },
   "devDependencies": {
     "typescript": "^5.4.0",
-    "tsx": "^4.0.0"
+    "tsx": "^4.0.0",
+    "@types/node": "^20.0.0"
   }
 }

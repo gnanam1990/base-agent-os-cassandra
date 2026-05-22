@@ -1,0 +1,10 @@
+[package]
+name = "cassandra-engine"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Cassandra signal classifier engine"
+
+[dependencies]
+
+[dev-dependencies]

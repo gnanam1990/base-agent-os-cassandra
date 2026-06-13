@@ -7,8 +7,10 @@ import { streamRoutes } from './routes/stream';
 
 const app = new Hono();
 
+// Single payment gate for every paid signals route. The wildcard already covers
+// /api/signals/:id/hedge; a second app.use for it would run the x402 middleware
+// twice and attempt to settle the same payment twice.
 app.use('/api/signals/*', x402);
-app.use('/api/signals/:id/hedge', x402);
 
 app.route('/api/signals', signalRoutes);
 app.route('/api/signals/stream', streamRoutes);
